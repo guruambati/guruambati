@@ -1,167 +1,174 @@
 # Hi, I'm Guru 
 
-## Senior SDET • AI Quality Engineer • LLM Evaluation • Test Infrastructure
+## Senior SDET • AI Quality Engineer • Test Infrastructure • LLM Evaluation
 
+I've spent the last decade building quality platforms for banking, cybersecurity, insurance, and cloud-native SaaS products.
 
-I've spent more than 10 years building automation frameworks and quality platforms across banking, cybersecurity, cloud SaaS, and enterprise systems.
+My work started with traditional automation frameworks, API testing, CI/CD pipelines, and distributed systems. Over the past few years that naturally evolved into a different challenge:
 
-Today my focus is AI Quality Engineering.
+> **How do you build confidence in software that doesn't produce the same answer twice?**
 
-I'm interested in one question:
+That question led me into AI Quality Engineering.
 
-> **How do you build confidence in systems that don't produce the same answer twice?**
-
-Everything in this portfolio explores that problem through practical engineering projects around LLM evaluation, AI agents, RAG systems, browser automation, observability, and modern test infrastructure.
+Today I'm building practical frameworks for evaluating LLMs, AI agents, RAG systems, Voice AI, and AI-powered applications using the same engineering discipline I've applied to enterprise software throughout my career.
 
 ---
 
-# Current Focus
+# What I'm Working On
 
-I'm building production-inspired AI quality engineering frameworks covering:
+I'm building production-inspired AI quality engineering frameworks around:
 
 - LLM Evaluation
-- Agent Testing
+- AI Agent Testing
 - RAG Validation
+- Voice AI Quality
+- Healthcare AI Safety
 - Prompt Injection Security
 - AI Infrastructure Validation
 - Conversational AI
-- Voice AI
-- AI Performance
 - AI Observability
+- Performance & Reliability
 - Test Infrastructure
 - CI/CD Quality Gates
+
+My goal isn't to build demos.
+
+It's to build reusable engineering frameworks that help teams ship AI systems with confidence.
 
 ---
 
 # AI Quality Engineering Architecture
 
-
-                         User / Voice / API
-                                  │
-                                  ▼
-                       Prompt + Context Builder
-                                  │
-                                  ▼
-                     LLM / Agent / RAG Pipeline
-                                  │
-             ┌────────────┬─────────────┬────────────┐
-             │            │             │            │
-             ▼            ▼             ▼            ▼
-         Retrieval     Tool Calls    Memory      External APIs
-             │            │             │            │
-             └────────────┴──────┬──────┴────────────┘
-                                 ▼
-                     AI Quality Evaluation Layer
-                                 │
-      ┌────────────────────────────────────────────────────┐
-      │                                                    │
-      │ Faithfulness                                       │
-      │ Hallucination                                      │
-      │ Relevance                                          │
-      │ Context Precision                                  │
-      │ Safety                                             │
-      │ Prompt Injection                                   │
-      │ Tool Validation                                    │
-      │ Latency                                            │
-      │ Cost                                                │
-      │ Regression                                         │
-      │ Observability                                      │
-      │                                                    │
-      └────────────────────────────────────────────────────┘
-                                 │
-                                 ▼
-                 GitHub Actions • CI/CD Quality Gates
-                                 │
-                                 ▼
-                     Reports • Metrics • Dashboards
-
+```text
+                    User / Voice / API Request
+                               │
+                               ▼
+                     Prompt + Context Builder
+                               │
+                               ▼
+                  LLM / Agent / RAG Application
+                               │
+         ┌──────────────┬───────────────┬─────────────┐
+         │              │               │             │
+         ▼              ▼               ▼             ▼
+    Retrieval      Tool Calls       Memory       External APIs
+         │              │               │             │
+         └──────────────┴───────────────┴─────────────┘
+                               │
+                               ▼
+                  AI Quality Evaluation Layer
+                               │
+     ┌────────────────────────────────────────────────────┐
+     │ Faithfulness                                       │
+     │ Hallucination Detection                            │
+     │ Answer Relevance                                   │
+     │ Context Precision                                  │
+     │ Safety & Prompt Injection                          │
+     │ Tool Call Validation                               │
+     │ Latency & Performance                              │
+     │ Cost & Token Usage                                 │
+     │ Regression Stability                               │
+     │ Observability & Tracing                            │
+     └────────────────────────────────────────────────────┘
+                               │
+                               ▼
+               GitHub Actions • CI/CD Quality Gates
+                               │
+                               ▼
+                  Reports • Dashboards • Metrics
 ```
 
 ---
 
 # Featured Projects
 
-| Repository | Focus |
-|------------|-------|
-| AI Chaos Engineering Lab | Failure injection and resilience testing for AI systems |
-| Agent Evaluation Platform | Agent planning, tool calling and workflow validation |
-| Distributed AI Test Platform | Distributed AI testing infrastructure |
-| LLM Performance Lab | Latency, throughput and scalability testing |
-| AI Infrastructure Validation | Infrastructure quality for AI applications |
-| LLM Evaluation Framework | DeepEval, RAGAS, rubric-based evaluation |
-| RAG Testing Framework | Retrieval quality and grounding |
-| Conversational AI Quality | Multi-turn conversation testing |
-| Prompt Injection Security | Jailbreak and adversarial prompt testing |
-| MCP Testing Framework | Model Context Protocol validation |
-| Playwright AI Test Suite | Browser automation for AI applications |
-| AI API Contract Testing | API validation for AI services |
+| Project | Focus |
+|----------|-------|
+| Voice AI Quality Lab | Automated evaluation of Voice AI agents including STT degradation, barge-in, latency, hallucination detection, escalation, and PII-safe summaries |
+| Healthcare AI Quality | Medical AI safety, PHI protection, dosage validation, retrieval quality, grounded responses, and clinical risk evaluation |
+| Agent Evaluation Platform | AI agent planning, tool-call validation, workflow reliability, and autonomous task evaluation |
+| LLM Evaluation Framework | DeepEval and RAGAS based evaluation for faithfulness, relevance, hallucination detection, and regression testing |
+| RAG Testing Framework | Retrieval precision, context quality, grounding, citation validation, and answer consistency |
+| Prompt Injection Security | Jailbreak detection, adversarial prompts, prompt leakage, and safety validation |
+| AI Performance Lab | Latency, throughput, scalability, and inference performance testing |
+| Playwright AI Test Suite | Browser automation for AI-powered web applications |
+| AI API Contract Testing | Contract validation and schema verification for AI services |
+| AI Infrastructure Validation | Infrastructure quality, deployment validation, resilience, and production readiness |
+| AI Chaos Engineering Lab | Failure injection, resiliency testing, and recovery validation |
+| MCP Testing Framework | Model Context Protocol validation and tool integration testing |
 
-Additional repositories cover observability, regression testing, synthetic data generation, model validation, browser agents, storage automation, and developer tooling.
+Additional repositories cover observability, regression testing, synthetic data generation, model validation, browser agents, cloud automation, storage systems, and developer tooling.
 
 ---
 
-# Engineering Philosophy
+# How I Think About AI Quality
 
-Traditional software testing asks:
+Traditional software testing asks a simple question:
 
-> Did the application return the correct answer?
+> **Did the application produce the expected output?**
 
-AI quality engineering asks:
+AI systems are different.
 
-> Is the model behaving acceptably over repeated executions?
+The same prompt may generate different responses while still being correct.
 
-That changes everything.
-
-Instead of exact string matching, I evaluate systems using measurable quality dimensions:
+Instead of exact string matching, I evaluate systems using measurable quality dimensions such as:
 
 - Faithfulness
-- Hallucination
+- Hallucination Detection
 - Relevance
+- Context Quality
 - Safety
+- Prompt Injection Resistance
+- Tool Call Accuracy
+- Reliability
 - Latency
 - Cost
-- Reliability
-- Tool correctness
-- Regression stability
+- Regression Stability
+
+The goal isn't deterministic output.
+
+The goal is deterministic quality.
 
 ---
 
 # Enterprise Background
 
-Before moving deeper into AI Quality Engineering I spent over a decade building automation platforms across regulated industries.
+Everything I build for AI is grounded in enterprise engineering experience.
 
-### Banking
+## Banking & Payments
 
+- LoanIQ
+- nCino
 - ISO 20022
 - SWIFT MT/MX
 - ACH
 - Fedwire
-- LoanIQ
-- nCino
 - AML / KYC
 - Fircosoft
 - Kafka
-- SQL reconciliation
-- GraphQL schema validation
+- SQL Reconciliation
+- GraphQL Contract Validation
 
-### Cybersecurity
+## Cloud Security
 
 - FortiAnalyzer Cloud
 - FortiGate Cloud
 - FortiToken Cloud
 - FortiSASE
-- Identity
 - OAuth
 - MFA
-- Telemetry pipelines
+- Distributed Telemetry
+- Log Analytics
+- Identity Services
 
-### Test Infrastructure
+## Test Infrastructure
 
+- Python
 - PyTest
 - Playwright
 - Selenium
-- Jenkins
 - GitHub Actions
+- Jenkins
 - Docker
 - Kubernetes
 - AWS
@@ -174,75 +181,39 @@ Before moving deeper into AI Quality Engineering I spent over a decade building 
 
 ### Languages
 
-Python
-
-TypeScript
-
-JavaScript
-
-Java
-
-SQL
+Python • TypeScript • JavaScript • Java • SQL
 
 ### AI
 
-DeepEval
-
-RAGAS
-
-Claude
-
-Claude Code
-
-GitHub Copilot
-
-MCP
-
-LLM-as-a-Judge
+DeepEval • RAGAS • Claude • Claude Code • GitHub Copilot • MCP • LLM-as-a-Judge
 
 ### Automation
 
-PyTest
-
-Playwright
-
-REST Assured
-
-Postman
-
-GraphQL
-
-API Testing
-
-Performance Testing
-
-k6
-
-JMeter
+PyTest • Playwright • Selenium • REST Assured • Postman • GraphQL • API Testing • k6 • JMeter
 
 ---
 
-# What I'm Building Next
+# Current Focus
 
-Current areas of exploration include:
+I'm currently exploring:
 
-- Voice AI Quality Engineering
-- Healthcare AI Evaluation
-- Agent Observability
-- Multi-Agent Testing
+- Multi-Agent Systems
 - AI Reliability Engineering
+- Voice AI Evaluation
+- Healthcare AI Safety
+- AI Observability
 - AI Platform Testing
 
 ---
 
 # Connect
 
-guruambati11@gmail.com
+**guruambati11@gmail.com**
 
-https://linkedin.com/in/guruamb
+ **https://linkedin.com/in/guruamb**
 
-https://github.com/guruambati
+ **https://github.com/guruambati**
 
 ---
 
-*"Quality isn't proving software works once. It's building enough evidence that you trust it every time."*
+> *"Quality isn't proving software works once. It's building enough evidence that engineers trust it every time."*

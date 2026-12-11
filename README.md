@@ -14,6 +14,15 @@ Today I'm building practical frameworks for evaluating LLMs, AI agents, RAG syst
 
 ---
 
+# Start Here
+
+**[agent-evaluation-platform](https://github.com/guruambati/agent-evaluation-platform)**: eval-driven development for an AI agent that triages malware detonation reports.
+Golden dataset, trajectory and tool-use scoring, grounding checks that catch hallucinated IOCs, an LLM judge calibrated against human labels, and a CI gate that blocks any prompt, model or tool change that regresses. Production misses become permanent eval cases.
+
+**[llm-performance-lab](https://github.com/guruambati/llm-performance-lab)**: load tests for that agent service with Locust and k6, latency and error budgets enforced in CI, client vs server p95 cross-checked against Prometheus, and a Grafana dashboard with SLO alerts.
+
+---
+
 # What I'm Working On
 
 I'm building production-inspired AI quality engineering frameworks around:
@@ -84,18 +93,21 @@ It's to build reusable engineering frameworks that help teams ship AI systems wi
 
 | Project | Focus |
 |----------|-------|
+| [Agent Evaluation Platform](https://github.com/guruambati/agent-evaluation-platform) | Eval-driven development for a security triage agent: golden datasets, trajectory and tool-use evals, judge calibration, CI eval gates, agent skill files |
+| [LLM Performance Lab](https://github.com/guruambati/llm-performance-lab) | Locust and k6 load tests for an agent service, CI performance budgets, Prometheus and Grafana |
+| [Agent Tool-Call Testing](https://github.com/guruambati/agent-tool-call-testing-framework) | Tool selection, argument validation, and planner behaviour for AI agents |
+| [MCP Testing Framework](https://github.com/guruambati/mcp-testing-framework) | Model Context Protocol validation and tool integration testing |
+| [LLM Regression Suite](https://github.com/guruambati/llm-regression-test-suite) | Golden-dataset regression testing for LLM output |
+| [S3 Storage Automation](https://github.com/guruambati/s3-storage-automation) | Object storage tests: multipart, integrity, presigned URLs, concurrency |
 | Voice AI Quality Lab | Automated evaluation of Voice AI agents including STT degradation, barge-in, latency, hallucination detection, escalation, and PII-safe summaries |
 | Healthcare AI Quality | Medical AI safety, PHI protection, dosage validation, retrieval quality, grounded responses, and clinical risk evaluation |
-| Agent Evaluation Platform | AI agent planning, tool-call validation, workflow reliability, and autonomous task evaluation |
 | LLM Evaluation Framework | DeepEval and RAGAS based evaluation for faithfulness, relevance, hallucination detection, and regression testing |
 | RAG Testing Framework | Retrieval precision, context quality, grounding, citation validation, and answer consistency |
 | Prompt Injection Security | Jailbreak detection, adversarial prompts, prompt leakage, and safety validation |
-| AI Performance Lab | Latency, throughput, scalability, and inference performance testing |
 | Playwright AI Test Suite | Browser automation for AI-powered web applications |
 | AI API Contract Testing | Contract validation and schema verification for AI services |
 | AI Infrastructure Validation | Infrastructure quality, deployment validation, resilience, and production readiness |
 | AI Chaos Engineering Lab | Failure injection, resiliency testing, and recovery validation |
-| MCP Testing Framework | Model Context Protocol validation and tool integration testing |
 
 Additional repositories cover observability, regression testing, synthetic data generation, model validation, browser agents, cloud automation, storage systems, and developer tooling.
 
@@ -185,11 +197,15 @@ Python • TypeScript • JavaScript • Java • SQL
 
 ### AI
 
-DeepEval • RAGAS • Claude • Claude Code • GitHub Copilot • MCP • LLM-as-a-Judge
+DeepEval • RAGAS • Claude • Claude Code • Agent Skills • Ollama • MCP • LLM-as-a-Judge • Judge Calibration • Eval-Driven Development
 
 ### Automation
 
-PyTest • Playwright • Selenium • REST Assured • Postman • GraphQL • API Testing • k6 • JMeter
+PyTest • Playwright • Selenium • REST Assured • Postman • GraphQL • API Testing • Locust • k6 • JMeter
+
+### Observability
+
+Prometheus • Grafana • GitHub Actions • Jenkins • Docker
 
 ---
 

@@ -2,6 +2,8 @@
 
 ## Senior SDET • AI Quality Engineer • Test Infrastructure • LLM Evaluation
 
+[Portfolio](https://guruambati.github.io/ai-qa-portfolio/) · [Résumé (PDF)](https://guruambati.github.io/ai-qa-portfolio/Guru-Ambati-Resume.pdf)
+
 I've spent the last decade building quality platforms for banking, cybersecurity, insurance, and cloud-native SaaS products.
 
 My work started with traditional automation frameworks, API testing, CI/CD pipelines, and distributed systems. Over the past few years that naturally evolved into a different challenge:
